@@ -8,4 +8,4 @@ Android 9 及以上的本地阅读器，支持 TXT、PDF、ZIP 与 CBZ。
 
 本仓库仅发布安装包和更新公告，不包含应用源码。
 
-作者：suqingyu18、OpenAI Codex
+作者：苏青鱼、OpenAI Codex
